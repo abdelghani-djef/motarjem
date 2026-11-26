@@ -1,0 +1,22 @@
+[project]
+name = "motarjem"
+version = "0.1.0"
+description = "Translates Word, PDF and photographed documents between Arabic, French and English, and turns photos into editable documents."
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.32",
+    "python-multipart>=0.0.12",
+    "httpx>=0.28",
+    "python-docx>=1.1",
+    "pypdfium2>=4.30",
+    "pillow>=11.0",
+    "pillow-heif>=0.20",
+    "pytesseract>=0.3.13",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.3"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
